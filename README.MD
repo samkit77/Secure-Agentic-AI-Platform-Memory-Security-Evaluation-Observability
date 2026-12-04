@@ -31,7 +31,7 @@ The system combines **adaptive retrieval, multi-agent orchestration, long-term s
 | 🔌 **LLM Gateway**            | Portkey routing, retries & fallback                           |
 | 📊 **Observability**          | LangSmith traces, tokens, cost & latency                      |
 | 🧪 **Evaluation**             | DeepEval + Ragas + PyRIT                                      |
-| 🎨 **Frontend**               | Streamlit                                                     |
+| 🎨 **Frontend**               | HTML, CSS, JavaScript                                                     |
 
 ---
 
@@ -364,7 +364,7 @@ Security
 | Observability   | LangSmith                                  |
 | Evaluation      | DeepEval + Ragas                           |
 | Red Teaming     | Microsoft PyRIT                            |
-| Frontend        | Streamlit                                  |
+| Frontend        | HTML, CSS, JavaScript                                  |
 
 ---
 
